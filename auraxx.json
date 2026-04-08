@@ -1,0 +1,82 @@
+[
+    {
+      "titulo": "The Legend of Zelda: Breath of the Wild",
+      "autor": "Nintendo",
+      "ano": 2017,
+      "sinopse": "Após um sono de cem anos, Link desperta sozinho em um mundo que não recorda mais. Agora, o herói lendário deve explorar um vasto e perigoso território para recuperar suas memórias e salvar Hyrule antes que Calamity Ganon destrua tudo.",
+      "preco": 299.0,
+      "idadeMinima": 10
+    },
+    {
+      "titulo": "The Witcher 3: Wild Hunt",
+      "autor": "CD Projekt Red",
+      "ano": 2015,
+      "sinopse": "O caçador de monstros Geralt de Rivia está em busca de sua filha adotiva, Ciri, que está sendo perseguida pela Caçada Selvagem. Um mundo aberto épico onde suas escolhas moldam o destino de reinos inteiros.",
+      "preco": 129.9,
+      "idadeMinima": 18
+    },
+    {
+      "titulo": "Elden Ring",
+      "autor": "FromSoftware",
+      "ano": 2022,
+      "sinopse": "Nas Terras Entre, governadas pela Rainha Marika, o Anel Príncipio foi destruído. Como um Maculado, você deve atravessar o reino, derrotar semideuses e restaurar o Anel para se tornar o Lorde Príncipio.",
+      "preco": 249.5,
+      "idadeMinima": 16
+    },
+    {
+      "titulo": "God of War Ragnarök",
+      "autor": "Santa Monica Studio",
+      "ano": 2022,
+      "sinopse": "Kratos e Atreus devem viajar por cada um dos Nove Reinos em busca de respostas, enquanto as forças de Asgard se preparam para a batalha profetizada que causará o fim do mundo.",
+      "preco": 349.9,
+      "idadeMinima": 18
+    },
+    {
+      "titulo": "Red Dead Redemption 2",
+      "autor": "Rockstar Games",
+      "ano": 2018,
+      "sinopse": "Estados Unidos, 1899. O fim da era do velho oeste começou. Arthur Morgan e a gangue Van der Linde são forçados a fugir enquanto agentes federais e caçadores de recompensas os perseguem pelo coração da América.",
+      "preco": 239.0,
+      "idadeMinima": 18
+    },
+    {
+      "titulo": "Hollow Knight",
+      "autor": "Team Cherry",
+      "ano": 2017,
+      "sinopse": "Explore as ruínas de um reino de insetos outrora vasto em Hallownest. Um metroidvania desafiador onde você descobre mistérios antigos, enfrenta chefes épicos e escolhe seu próprio caminho.",
+      "preco": 46.99,
+      "idadeMinima": 10
+    },
+    {
+      "titulo": "The Last of Us Part I",
+      "autor": "Naughty Dog",
+      "ano": 2013,
+      "sinopse": "Em uma civilização devastada, onde infectados e sobreviventes implacáveis avançam desenfreados, Joel, um protagonista amargurado, é contratado para tirar Ellie, uma garota de 14 anos, de uma zona de quarentena militar.",
+      "preco": 199.9,
+      "idadeMinima": 18
+    },
+    {
+      "titulo": "Minecraft",
+      "autor": "Mojang Studios",
+      "ano": 2011,
+      "sinopse": "Explore mundos gerados aleatoriamente e construa das casas mais simples aos castelos mais grandiosos. Jogue no modo criativo com recursos ilimitados ou minere as profundezas do mundo no modo sobrevivência.",
+      "preco": 99.0,
+      "idadeMinima": 0
+    },
+    {
+      "titulo": "Free Fire",
+      "autor": "Garena",
+      "ano": 2017,
+      "sinopse": "A partida coloca 50 jogadores em uma ilha, onde devem buscar armas e suprimentos para sobreviverem, enquanto a área de jogo diminui, até que apenas um jogador ou esquadrão vença.",
+      "preco": 199.9,
+      "idadeMinima": 14
+    },
+    {
+      "titulo": "Stardew Valley",
+      "autor": "ConcernedApe",
+      "ano": 2016,
+      "sinopse": "Você herdou a antiga fazenda do seu avô em Stardew Valley. Equipado com ferramentas de segunda mão e algumas moedas, você parte para começar sua nova vida no campo e transformar terra infértil em um lar próspero.",
+      "preco": 24.99,
+      "idadeMinima": 0
+    }
+  ]
